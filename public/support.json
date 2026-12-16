@@ -1,0 +1,84 @@
+{
+  "repairSteps": [
+    { "icon": "bi-box-arrow-in-down", "title": "Bring it in", "text": "Visit any of our stores with your watch. No appointment is needed." },
+    { "icon": "bi-clipboard-check", "title": "Inspection and quote", "text": "We check the watch, explain what it needs and give you an estimate before any work begins." },
+    { "icon": "bi-tools", "title": "Careful repair", "text": "Our watchmakers carry out the work and test the watch when they finish." },
+    { "icon": "bi-bag-check", "title": "Collect it", "text": "We tell you when it is ready, and you collect it with a receipt for the work." }
+  ],
+  "appraisal": {
+    "appraise": [
+      "Luxury and designer watches",
+      "Vintage and pre-owned watches",
+      "Watches you plan to sell, insure or inherit"
+    ],
+    "bring": [
+      "The watch itself, and its original box if you have it",
+      "Papers, receipts or warranty cards",
+      "Any service records",
+      "A valid form of ID"
+    ]
+  },
+  "categories": ["Buying", "Repair", "Appraisal", "Care"],
+  "faqs": [
+    {
+      "id": 1,
+      "category": "Repair",
+      "question": "How often should I service my watch?",
+      "answer": "A mechanical watch usually needs a service every few years to keep the parts clean and oiled. A quartz watch mainly needs a new battery every few years, plus a check if it stops keeping good time."
+    },
+    {
+      "id": 2,
+      "category": "Repair",
+      "question": "How long does a repair take?",
+      "answer": "It depends on the problem. A battery change is quick, while a full service takes longer. We give you an estimate when you bring the watch in."
+    },
+    {
+      "id": 3,
+      "category": "Repair",
+      "question": "Can you repair a watch I bought somewhere else?",
+      "answer": "Yes. We look at watches from many brands. Bring it in and we will tell you honestly what it needs."
+    },
+    {
+      "id": 4,
+      "category": "Repair",
+      "question": "Can you replace my watch battery?",
+      "answer": "Yes. We replace batteries in-store and check the seals so the watch stays protected from water and dust."
+    },
+    {
+      "id": 5,
+      "category": "Appraisal",
+      "question": "What does an appraisal include?",
+      "answer": "We examine the brand, model, condition, materials and any papers that come with the watch, then give you a written valuation."
+    },
+    {
+      "id": 6,
+      "category": "Appraisal",
+      "question": "Can I sell my watch to you after an appraisal?",
+      "answer": "You are free to sell it to us, keep it, or use the valuation for insurance. There is no pressure to sell."
+    },
+    {
+      "id": 7,
+      "category": "Buying",
+      "question": "Do your new watches come with a warranty?",
+      "answer": "New watches come with the manufacturer's warranty. We explain what it covers when you buy."
+    },
+    {
+      "id": 8,
+      "category": "Buying",
+      "question": "Which brands do you sell?",
+      "answer": "We carry watches such as Michael Kors, Rolex, Citizen Eco-Drive and Bulova, and more. Our Products page shows the full range."
+    },
+    {
+      "id": 9,
+      "category": "Care",
+      "question": "Is my watch water resistant?",
+      "answer": "Check the rating on the case back or in the manual. Seals wear out over time, so we recommend a water-resistance test every year or two if you swim with your watch."
+    },
+    {
+      "id": 10,
+      "category": "Care",
+      "question": "How do I look after my watch every day?",
+      "answer": "Wipe it with a soft dry cloth, keep it away from strong magnets and extreme heat, and store it somewhere dry. Rinse it with fresh water if it gets salty or dirty and the rating allows it."
+    }
+  ]
+}

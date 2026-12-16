@@ -1,0 +1,80 @@
+.contact-card {
+  background: var(--panel);
+  border: 1px solid rgba(201, 164, 76, 0.25);
+  border-radius: 12px;
+  padding: 1.75rem;
+}
+.contact-card h2 {
+  color: var(--gold);
+  font-size: 1.35rem;
+  margin: 0 0 1.25rem;
+}
+.contact-card h3 {
+  font-size: 1.05rem;
+  margin: 1.75rem 0 0.75rem;
+  color: var(--gold-light);
+}
+
+.contact-card .form-control,
+.contact-card .form-select {
+  background-color: #0f1116;
+  border-color: rgba(201, 164, 76, 0.35);
+  color: var(--text);
+}
+.contact-card .form-control:focus,
+.contact-card .form-select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(201, 164, 76, 0.25);
+}
+.contact-card .form-control.is-invalid,
+.contact-card .form-select.is-invalid {
+  border-color: #ff6b6b;
+}
+
+.field-error {
+  color: #ff8a8a;
+  font-size: 0.875rem;
+  margin-top: 0.3rem;
+}
+.char-count {
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: right;
+  margin-top: 0.25rem;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.contact-list li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 0.9rem;
+}
+.contact-list i {
+  color: var(--gold);
+  font-size: 1.15rem;
+}
+.contact-list a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+.contact-list a:hover {
+  color: var(--gold-light);
+}
+
+.hours-table {
+  width: 100%;
+  color: var(--muted);
+}
+.hours-table td {
+  padding: 0.3rem 0;
+}
+.hours-table td:last-child {
+  text-align: right;
+  color: var(--text);
+}

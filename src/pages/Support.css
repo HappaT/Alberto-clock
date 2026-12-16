@@ -1,0 +1,219 @@
+.support-heading {
+  color: var(--gold);
+  font-size: 1.5rem;
+  margin: 2.5rem 0 1rem;
+}
+
+/* ---------- repair steps ---------- */
+.step-card {
+  position: relative;
+  background: var(--panel);
+  border: 1px solid rgba(201, 164, 76, 0.25);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.step-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+.step-card > i {
+  font-size: 1.9rem;
+  color: var(--gold);
+}
+.step-number {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--black);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.step-card h3 {
+  font-size: 1.1rem;
+  margin: 0.75rem 0 0.4rem;
+}
+.step-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ---------- appraisal cards ---------- */
+.info-card {
+  background: var(--panel);
+  border: 1px solid rgba(201, 164, 76, 0.25);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+.info-card h3 {
+  color: var(--gold-light);
+  font-size: 1.15rem;
+  margin: 0 0 0.75rem;
+}
+.info-card h3 i {
+  color: var(--gold);
+  margin-right: 0.4rem;
+}
+.info-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--text);
+}
+.info-card li {
+  margin-bottom: 0.4rem;
+}
+
+/* ---------- FAQ search and filters ---------- */
+.faq-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+.faq-search {
+  position: relative;
+  flex: 1 1 260px;
+}
+.faq-search i {
+  position: absolute;
+  left: 0.9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold);
+}
+.faq-search input {
+  width: 100%;
+  padding: 0.6rem 0.9rem 0.6rem 2.4rem;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid rgba(201, 164, 76, 0.35);
+  border-radius: 999px;
+}
+.faq-search input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(201, 164, 76, 0.25);
+}
+.faq-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.support-pill {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid rgba(201, 164, 76, 0.4);
+  border-radius: 999px;
+  padding: 0.35rem 1rem;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.support-pill:hover {
+  color: var(--gold-light);
+  border-color: var(--gold);
+}
+.support-pill.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--black);
+  font-weight: 600;
+}
+
+/* ---------- FAQ accordion ---------- */
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+.faq-empty {
+  color: var(--muted);
+}
+.faq-item {
+  background: var(--panel);
+  border: 1px solid rgba(201, 164, 76, 0.25);
+  border-radius: 12px;
+  transition: border-color 0.25s ease;
+}
+.faq-item.open,
+.faq-item:hover {
+  border-color: var(--gold);
+}
+.faq-item h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+.faq-question {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  text-align: left;
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  font-weight: 600;
+}
+.faq-question i {
+  color: var(--gold);
+  transition: transform 0.25s ease;
+}
+.faq-item.open .faq-question i {
+  transform: rotate(180deg);
+}
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+.faq-item.open .faq-answer {
+  grid-template-rows: 1fr;
+}
+.faq-answer > div {
+  overflow: hidden;
+}
+.faq-answer p {
+  margin: 0;
+  padding: 0 1.25rem 1.1rem;
+  color: var(--muted);
+}
+
+/* ---------- help strip ---------- */
+.support-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding: 1.75rem;
+  border-radius: 12px;
+  background: radial-gradient(circle at 0% 0%, #1d1a10 0%, var(--panel) 70%);
+  border: 1px solid rgba(201, 164, 76, 0.35);
+}
+.support-cta h2 {
+  font-size: 1.3rem;
+  margin: 0 0 0.4rem;
+}
+.support-cta p {
+  margin: 0;
+  color: var(--muted);
+}
+.support-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-answer,
+  .faq-question i {
+    transition: none;
+  }
+}

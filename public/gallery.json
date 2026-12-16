@@ -1,0 +1,26 @@
+{
+  "categories": [
+    { "id": "Rolex", "name": "Rolex" },
+    { "id": "Patek Philippe", "name": "Patek Philippe" },
+    { "id": "Cartier", "name": "Cartier" },
+    { "id": "clocks", "name": "Clocks" },
+    { "id": "Hublot", "name": "Hublot" }
+  ],
+  "items": [
+    { "id": 1, "title": "Midnight Dress Watch", "category": "Rolex", "caption": "A slim dress watch with a deep navy dial.", "image": "/images/Rolex1_watch_01.jpg" },
+    { "id": 2, "title": "Champagne Classic", "category": "Rolex", "caption": "Warm champagne dial with gold-toned markers.", "image": "/images/collection1_watch_02.jpg" },
+    { "id": 3, "title": "Forest Green Automatic", "category": "Rolex", "caption": "A rich green dial for a bold statement.", "image": "/images/collection1_watch_03.jpg" },
+    { "id": 4, "title": "Heritage 1960", "category": "Patek Philippe", "caption": "Inspired by the classic watches of the 1960s.", "image": "/images/collection1_watch_04.jpg" },
+    { "id": 5, "title": "Burgundy Pocket Style", "category": "Patek Philippe", "caption": "A deep burgundy dial with a timeless look.", "image": "/images/collection1_watch_05.jpg" },
+    { "id": 6, "title": "Silver Officer", "category": "Patek Philippe", "caption": "Clean silver dial in the style of an officer's watch.", "image": "/images/collection1_watch_06.jpg" },
+    { "id": 7, "title": "Active Tracker", "category": "Cartier", "caption": "Fitness tracking with a bright, clear display.", "image": "/images/collection1_watch_07.jpg" },
+    { "id": 8, "title": "Connected Classic", "category": "Cartier", "caption": "Smart features inside a classic round case.", "image": "/images/collection1_watch_08.jpg" },
+    { "id": 9, "title": "Sport Chronograph", "category": "Cartier", "caption": "Built for training, timing and long days.", "image": "/images/collection1_watch_09.jpg" },
+    { "id": 10, "title": "Mantel Clock", "category": "clocks", "caption": "A graceful clock for the living room shelf.", "image": "/images/collection1_watch_15.jpg" },
+    { "id": 11, "title": "Wall Clock", "category": "clocks", "caption": "Simple, readable and easy to hang.", "image": "/images/collection1_watch_16.jpg" },
+    { "id": 12, "title": "Desk Clock", "category": "clocks", "caption": "A small clock that keeps your desk on time.", "image": "/images/collection2_watch_12.jpg" },
+    { "id": 1, "title": "Elegant Watch", "category": "Hublot", "caption": "suitable for casual wear.", "image": "/images/collection2_watch_04.jpg" },
+    { "id": 1, "title": "Diamond Watch", "category": "Hublot", "caption": "Everyday wear.", "image": "/images/collection2_watch_03.jpg" },
+    { "id": 1, "title": "Gold x Diamond Watch", "category": "Hublot", "caption": "Business casual.", "image": "/images/collection2_watch_01.jpg" }
+  ]
+}

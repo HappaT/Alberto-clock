@@ -1,0 +1,59 @@
+{
+  "stores": [
+    {
+      "id": "ikeja",
+      "name": "Alberto Watch Company, Ikeja",
+      "city": "Lagos",
+      "address": "12 Timepiece Avenue, Ikeja, Lagos",
+      "phone": "+234 800 000 0001",
+      "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+      "services": ["Retail", "Repair", "Appraisal"],
+      "lat": 6.6018,
+      "lon": 3.3515
+    },
+     {
+      "id": "Ikoyi",
+      "name": "Alberto Watch Company, Ikoyi",
+      "city": "Ikoyi",
+      "address": "8 johnson Close, Idowu crescent 2, Ikoyi",
+      "phone": "+234 800 000 1903",
+      "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+      "services": ["Retail", "Repair"],
+      "lat": 8.0765,
+      "lon": 7.4898
+    },
+    {
+      "id": "victoria-island",
+      "name": "Alberto Watch Company, Victoria Island",
+      "city": "Lagos",
+      "address": "5 Heritage Road, Victoria Island, Lagos",
+      "phone": "+234 800 000 8202",
+      "hours": "Mon to Sat, 10:00 AM to 7:00 PM",
+      "services": ["Retail", "Appraisal"],
+      "lat": 6.4281,
+      "lon": 3.4219
+    },
+    {
+      "id": "abuja",
+      "name": "Alberto Watch Company, Abuja",
+      "city": "Abuja",
+      "address": "8 Meridian Close, Wuse 2, Abuja",
+      "phone": "+234 800 000 7103",
+      "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+      "services": ["Retail", "Repair"],
+      "lat": 9.0765,
+      "lon": 7.4898
+    },
+    {
+      "id": "port-harcourt",
+      "name": "Alberto Watch Company, Port Harcourt",
+      "city": "Port Harcourt",
+      "address": "20 Chronos Street, GRA, Port Harcourt",
+      "phone": "+234 800 000 0204",
+      "hours": "Mon to Fri, 9:00 AM to 5:30 PM",
+      "services": ["Retail"],
+      "lat": 4.8156,
+      "lon": 7.0498
+    }
+  ]
+}

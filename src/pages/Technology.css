@@ -1,0 +1,51 @@
+.tech-card {
+  background: var(--panel);
+  border: 1px solid rgba(201, 164, 76, 0.25);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.tech-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+.tech-icon {
+  font-size: 2rem;
+  color: var(--gold);
+}
+.tech-card h2 {
+  font-size: 1.2rem;
+  margin: 0.75rem 0 0.5rem;
+}
+.tech-card p {
+  color: var(--muted);
+}
+.tech-points {
+  margin: 1rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+.tech-points li {
+  margin-bottom: 0.4rem;
+}
+
+.btn-outline-gold {
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  background: transparent;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.btn-outline-gold:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.section-heading {
+  color: var(--gold);
+  font-size: 1.5rem;
+  margin: 3rem 0 1rem;
+}
+.tech-table th {
+  color: var(--gold);
+}

@@ -1,0 +1,94 @@
+:root {
+  --black: #0b0c10;
+  --panel: #14161c;
+  --gold: #c9a44c;
+  --gold-light: #e6c677;
+  --text: #e8e8ea;
+  --muted: #9a9ca5;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--black);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- header + menu ---------- */
+.alberto-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #000;
+  border-bottom: 1px solid rgba(201, 164, 76, 0.35);
+}
+
+.alberto-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--gold) !important;
+  letter-spacing: 0.04em;
+}
+.alberto-logo i { font-size: 1.7rem; }
+.alberto-logo strong { color: #fff; }
+
+.navbar .nav-link {
+  color: var(--text);
+  padding: 0.55rem 0.9rem;
+  border-radius: 6px;
+  transition: color 0.25s ease, background-color 0.25s ease;
+}
+.navbar .nav-link:hover { color: var(--gold-light); }
+.navbar .nav-link.active {
+  color: var(--black);
+  background: var(--gold);
+}
+
+/* ---------- page fade-in ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.page-fade { animation: fadeIn 0.5s ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .page-fade { animation: none; }
+}
+
+/* ---------- shared page pieces ---------- */
+.page-title h1 { color: var(--gold); font-weight: 700; }
+.page-title p { color: var(--muted); }
+
+.hero {
+  padding: 5rem 1rem;
+  text-align: center;
+  background: radial-gradient(circle at 50% 0%, #1d1a10 0%, var(--black) 70%);
+  border-radius: 12px;
+}
+.hero-kicker {
+  color: var(--gold);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+.hero h1 { font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 800; }
+.hero-text {
+  max-width: 620px;
+  margin: 1rem auto 2rem;
+  color: var(--muted);
+}
+
+.btn-gold {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--black);
+  font-weight: 600;
+  transition: background-color 0.25s ease;
+}
+.btn-gold:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  color: var(--black);
+}

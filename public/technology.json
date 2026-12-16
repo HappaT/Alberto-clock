@@ -1,0 +1,90 @@
+{
+  "technologies": [
+    {
+      "id": "mechanical",
+      "title": "Mechanical Movement",
+      "icon": "bi-gear-wide-connected",
+      "summary": "A tiny engine of springs and gears that runs without a battery.",
+      "points": [
+        "A coiled mainspring stores energy and releases it slowly through the gear train.",
+        "Manual watches are wound by hand; automatic watches wind themselves from the movement of your wrist.",
+        "Needs a service every few years to keep the parts clean and oiled."
+      ]
+    },
+    {
+      "id": "quartz",
+      "title": "Quartz Movement",
+      "icon": "bi-lightning-charge",
+      "summary": "A battery sends power through a quartz crystal that vibrates at a steady rate.",
+      "points": [
+        "The crystal vibrates 32,768 times per second, which keeps time very accurately.",
+        "Affordable, light and low maintenance compared with mechanical watches.",
+        "The battery needs replacing every few years."
+      ]
+    },
+    {
+      "id": "solar",
+      "title": "Light-Powered (Solar)",
+      "icon": "bi-sun",
+      "summary": "Any light source charges the watch, so there is no battery to replace.",
+      "points": [
+        "A solar cell under the dial turns light into energy for a rechargeable cell.",
+        "Citizen Eco-Drive is a well-known example of this technology.",
+        "A full charge can keep the watch running for months in the dark."
+      ]
+    },
+    {
+      "id": "smart",
+      "title": "Smart Watch Technology",
+      "icon": "bi-smartwatch",
+      "summary": "A small computer on your wrist that connects to your phone.",
+      "points": [
+        "Sensors track heart rate, steps and sleep.",
+        "Bluetooth and GPS bring notifications, maps and apps.",
+        "The rechargeable battery is charged every few days."
+      ]
+    },
+    {
+      "id": "chronograph",
+      "title": "Chronograph",
+      "icon": "bi-stopwatch",
+      "summary": "A watch with a built-in stopwatch for timing events.",
+      "points": [
+        "Push buttons on the side start, stop and reset the timer.",
+        "Small sub-dials show elapsed seconds, minutes and hours.",
+        "Available in mechanical, quartz and smart watches."
+      ]
+    },
+    {
+      "id": "water",
+      "title": "Water Resistance",
+      "icon": "bi-droplet",
+      "summary": "Seals and gaskets protect the movement from moisture.",
+      "points": [
+        "30 m is suitable for splashes, and 50 m for showers and light swimming.",
+        "100 m is suitable for swimming, and 200 m or more for diving.",
+        "Gaskets wear out, so the seals should be tested regularly."
+      ]
+    },
+    {
+      "id": "crystal",
+      "title": "Sapphire Crystal",
+      "icon": "bi-gem",
+      "summary": "The clear glass over the dial, made from synthetic sapphire.",
+      "points": [
+        "Extremely hard, rating 9 on the Mohs scale, so it resists scratches.",
+        "Often has an anti-reflective coating for easier reading.",
+        "Found on most luxury watches."
+      ]
+    }
+  ],
+  "comparison": {
+    "columns": ["Type", "Power source", "Accuracy", "Maintenance"],
+    "rows": [
+      ["Mechanical", "Wound mainspring", "A few seconds per day", "Service every few years"],
+      ["Quartz", "Battery", "A few seconds per month", "Battery change every few years"],
+      ["Solar", "Light", "A few seconds per month", "Very low"],
+      ["Smart", "Rechargeable battery", "Synced with your phone", "Charge every few days"]
+    ]
+  }
+}

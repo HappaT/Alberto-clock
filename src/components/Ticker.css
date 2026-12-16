@@ -1,0 +1,59 @@
+/* leave room so the ticker never covers the footer */
+.app-shell {
+  padding-bottom: 42px;
+}
+
+.ticker {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1100;
+  height: 42px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #000;
+  border-top: 1px solid var(--gold);
+}
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: tickerMove 35s linear infinite;
+}
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+.ticker-group {
+  display: flex;
+  flex: none;
+  gap: 3rem;
+  padding-right: 3rem;
+}
+.ticker-item {
+  white-space: nowrap;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+.ticker-item i {
+  color: var(--gold);
+  margin-right: 0.4rem;
+}
+.ticker-item em {
+  font-style: normal;
+  color: var(--gold-light);
+}
+
+@keyframes tickerMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+  .ticker {
+    overflow-x: auto;
+  }
+}

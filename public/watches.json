@@ -1,0 +1,521 @@
+{
+  "_note": "SAMPLE DATA: replace names, descriptions, prices and images with your own.",
+  "lineups": [
+    {
+      "id": "luxury",
+      "name": "Luxury",
+      "icon": "bi-gem",
+      "description": "Premium watches from the world's finest makers."
+    },
+    {
+      "id": "vintage",
+      "name": "Vintage",
+      "icon": "bi-hourglass-split",
+      "description": "Classic timepieces with history and character."
+    },
+    {
+      "id": "smart",
+      "name": "Smart Watches",
+      "icon": "bi-smartwatch",
+      "description": "Modern watches with fitness tracking and connectivity."
+    },
+    {
+      "id": "everyday",
+      "name": "Everyday",
+      "icon": "bi-clock",
+      "description": "Reliable, stylish watches for daily wear."
+    },
+    {
+      "id": "clocks",
+      "name": "Clocks",
+      "icon": "bi-alarm",
+      "description": "Wall, table and mantel clocks."
+    }
+  ],
+  "watches": [
+    {
+      "id": 1,
+      "name": "Midnight Dress Watch",
+      "brand": "Alberto Select",
+      "lineup": "luxury",
+      "price": 1850,
+      "currency": "USD",
+      "image": "/images/collection1_watch_10.jpg", 
+      "gallery": [
+        "/images/collection1_watch_10.jpg"
+      ],
+      "description": "A slim dress watch with a deep navy dial and gold-toned case, made for formal evenings.",
+      "specs": {
+        "caseSize": "40 mm",
+        "movement": "Automatic",
+        "waterResistance": "50 m",
+        "strap": "Black leather"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Champagne Classic",
+      "brand": "Alberto Select",
+      "lineup": "luxury",
+      "price": 2100,
+      "currency": "USD",
+      "image": "/images/collection1_watch_11.jpg",
+      "gallery": [
+        "/images/collection1_watch_11.jpg"
+      ],
+      "description": "Warm champagne dial with gold markers and a brown leather strap. Easy to dress up or down.",
+      "specs": {
+        "caseSize": "39 mm",
+        "movement": "Automatic",
+        "waterResistance": "50 m",
+        "strap": "Brown leather"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 3,
+      "name": "Classic Steel Automatic",
+      "brand": "Rolex",
+      "lineup": "luxury",
+      "price": 8900,
+      "currency": "USD",
+      "image": "/images/collection1_watch_12.jpg",
+      "gallery": [
+        "/images/collection1_watch_12.jpg"
+      ],
+      "description": "A stainless steel automatic with a blue dial and a metal bracelet, built for everyday luxury.",
+      "specs": {
+        "caseSize": "40 mm",
+        "movement": "Automatic",
+        "waterResistance": "100 m",
+        "strap": "Steel bracelet"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 4,
+      "name": "Gold Heritage Automatic",
+      "brand": "Rolex",
+      "lineup": "luxury",
+      "price": 24500,
+      "currency": "USD",
+      "image": "/images/collection1_watch_13.jpg",
+      "gallery": [
+        "/images/collection1_watch_13.jpg"
+      ],
+      "description": "A gold-case automatic with a light dial, a statement piece for collectors. Currently out of stock.",
+      "specs": {
+        "caseSize": "36 mm",
+        "movement": "Automatic",
+        "waterResistance": "100 m",
+        "strap": "Gold-tone bracelet"
+      },
+      "condition": "New",
+      "inStock": false,
+      "featured": true
+    },
+    {
+      "id": 5,
+      "name": "Forest Green Automatic",
+      "brand": "Alberto Select",
+      "lineup": "luxury",
+      "price": 2650,
+      "currency": "USD",
+      "image": "/images/collection1_watch_14.jpg",
+      "gallery": [
+        "/images/collection1_watch_14.jpg"
+      ],
+      "description": "A rich green dial in a polished steel case, for a bold but refined look.",
+      "specs": {
+        "caseSize": "41 mm",
+        "movement": "Automatic",
+        "waterResistance": "100 m",
+        "strap": "Black leather"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 6,
+      "name": "Heritage 1960",
+      "brand": "Bulova",
+      "lineup": "vintage",
+      "price": 480,
+      "currency": "USD",
+      "image": "/images/collection1_watch_16.jpg",
+      "gallery": [
+        "/images/collection1_watch_16.jpg"
+      ],
+      "description": "Inspired by the classic watches of the 1960s, restored and checked by our watchmakers.",
+      "specs": {
+        "caseSize": "36 mm",
+        "movement": "Hand-wound",
+        "waterResistance": "30 m",
+        "strap": "Tan leather"
+      },
+      "condition": "Pre-owned",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 7,
+      "name": "Burgundy Pocket Style",
+      "brand": "Alberto Select",
+      "lineup": "vintage",
+      "price": 390,
+      "currency": "USD",
+      "image": "/images/collection2_watch_01.jpg",
+      "gallery": [
+        "/images/collection2_watch_01.jpg"
+      ],
+      "description": "A deep burgundy dial with gold-toned markers and a timeless shape.",
+      "specs": {
+        "caseSize": "38 mm",
+        "movement": "Hand-wound",
+        "waterResistance": "30 m",
+        "strap": "Dark brown leather"
+      },
+      "condition": "Pre-owned",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "name": "Silver Officer",
+      "brand": "Citizen",
+      "lineup": "vintage",
+      "price": 320,
+      "currency": "USD",
+      "image": "/images/collection2_watch_02.jpg",
+      "gallery": [
+        "/images/collection2_watch_02.jpg"
+      ],
+      "description": "A clean silver dial in the style of an officer's watch, simple and easy to read.",
+      "specs": {
+        "caseSize": "37 mm",
+        "movement": "Automatic",
+        "waterResistance": "30 m",
+        "strap": "Canvas strap"
+      },
+      "condition": "Pre-owned",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 9,
+      "name": "Hand-Wound Classic 1970",
+      "brand": "Alberto Select",
+      "lineup": "vintage",
+      "price": 540,
+      "currency": "USD",
+      "image": "/images/collection1_watch_03.jpg",
+      "gallery": [
+        "/images/collection1_watch_03.jpg"
+      ],
+      "description": "An ivory dial with a rose-gold case, a gentle piece with real period character.",
+      "specs": {
+        "caseSize": "35 mm",
+        "movement": "Hand-wound",
+        "waterResistance": "30 m",
+        "strap": "Brown leather"
+      },
+      "condition": "Pre-owned",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 10,
+      "name": "Active Tracker",
+      "brand": "Alberto Select",
+      "lineup": "smart",
+      "price": 199,
+      "currency": "USD",
+      "image": "/images/collection2_watch_04.jpg",
+      "gallery": [
+        "/images/collection2_watch_04.jpg"
+      ],
+      "description": "Fitness tracking with a bright display, heart-rate sensor and sleep tracking.",
+      "specs": {
+        "display": "1.4 in AMOLED",
+        "battery": "7 days",
+        "waterResistance": "50 m",
+        "features": "Heart rate, GPS, sleep tracking"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": 11,
+      "name": "Connected Classic",
+      "brand": "Alberto Select",
+      "lineup": "smart",
+      "price": 279,
+      "currency": "USD",
+      "image": "/images/collection2_watch_05.jpg",
+      "gallery": [
+        "/images/collection2_watch_05.jpg"
+      ],
+      "description": "Smart features with notifications and calls, wrapped in a classic leather strap.",
+      "specs": {
+        "display": "1.3 in AMOLED",
+        "battery": "5 days",
+        "waterResistance": "50 m",
+        "features": "Bluetooth calls, notifications, GPS"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 12,
+      "name": "Sport Chronograph Smart",
+      "brand": "Alberto Select",
+      "lineup": "smart",
+      "price": 249,
+      "currency": "USD",
+      "image": "/images/collection2_watch_06.jpg",
+      "gallery": [
+        "/images/collection2_watch_06.jpg"
+      ],
+      "description": "Built for training, with interval timers and a rugged case. Currently out of stock.",
+      "specs": {
+        "display": "1.4 in LCD",
+        "battery": "10 days",
+        "waterResistance": "100 m",
+        "features": "Interval timer, GPS, heart rate"
+      },
+      "condition": "New",
+      "inStock": false,
+      "featured": false
+    },
+    {
+      "id": 13,
+      "name": "Eco-Drive Sport",
+      "brand": "Citizen",
+      "lineup": "everyday",
+      "price": 350,
+      "currency": "USD",
+      "image": "/images/collection2_watch_07.jpg",
+      "gallery": [
+        "/images/collection2_watch_07.jpg"
+      ],
+      "description": "A light-powered sport watch that never needs a battery change, with a steel bracelet.",
+      "specs": {
+        "caseSize": "42 mm",
+        "movement": "Light-powered (Eco-Drive)",
+        "waterResistance": "100 m",
+        "strap": "Steel bracelet"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": 14,
+      "name": "Eco-Drive Titanium",
+      "brand": "Citizen",
+      "lineup": "everyday",
+      "price": 420,
+      "currency": "USD",
+      "image": "/images/collection2_watch_08.jpg",
+      "gallery": [
+        "/images/collection2_watch_08.jpg"
+      ],
+      "description": "A lightweight titanium case that is comfortable all day, powered by light.",
+      "specs": {
+        "caseSize": "41 mm",
+        "movement": "Light-powered (Eco-Drive)",
+        "waterResistance": "100 m",
+        "strap": "Titanium bracelet"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 15,
+      "name": "Eco-Drive Chronograph",
+      "brand": "Citizen",
+      "lineup": "everyday",
+      "price": 480,
+      "currency": "USD",
+      "image": "/images/collection2_watch_09.jpg",
+      "gallery": [
+        "/images/collection2_watch_09.jpg"
+      ],
+      "description": "A chronograph with three sub-dials for timing, in a polished steel case.",
+      "specs": {
+        "caseSize": "43 mm",
+        "movement": "Light-powered (Eco-Drive)",
+        "waterResistance": "100 m",
+        "strap": "Black leather"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 16,
+      "name": "Runway Chronograph",
+      "brand": "Michael Kors",
+      "lineup": "everyday",
+      "price": 275,
+      "currency": "USD",
+      "image": "/images/collection2_watch_10.jpg",
+      "gallery": [
+        "/images/collection2_watch_10.jpg"
+      ],
+      "description": "A fashion-forward chronograph with a bold case and gold-tone bracelet.",
+      "specs": {
+        "caseSize": "45 mm",
+        "movement": "Quartz",
+        "waterResistance": "50 m",
+        "strap": "Gold-tone bracelet"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": 17,
+      "name": "Rose Gold Slim",
+      "brand": "Michael Kors",
+      "lineup": "everyday",
+      "price": 225,
+      "currency": "USD",
+      "image": "/images/collection2_watch_11.jpg",
+      "gallery": [
+        "/images/collection2_watch_11.jpg"
+      ],
+      "description": "A slim rose-gold watch with a soft blush dial, light on the wrist.",
+      "specs": {
+        "caseSize": "36 mm",
+        "movement": "Quartz",
+        "waterResistance": "30 m",
+        "strap": "Rose-gold bracelet"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 18,
+      "name": "Precisionist Classic",
+      "brand": "Bulova",
+      "lineup": "everyday",
+      "price": 420,
+      "currency": "USD",
+      "image": "/images/collection2_watch_12.jpg",
+      "gallery": [
+        "/images/collection2_watch_12.jpg"
+      ],
+      "description": "A smooth sweeping seconds hand and a clean dial, a dependable daily watch.",
+      "specs": {
+        "caseSize": "40 mm",
+        "movement": "High-precision quartz",
+        "waterResistance": "30 m",
+        "strap": "Black leather"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 19,
+      "name": "Classic Diver",
+      "brand": "Bulova",
+      "lineup": "everyday",
+      "price": 380,
+      "currency": "USD",
+      "image": "/images/Rolex1_watch_01.jpg",
+      "gallery": [
+        "/images/Rolex1_watch_01.jpg"
+      ],
+      "description": "A rugged diver with a dark dial and strong water resistance for the beach or the pool.",
+      "specs": {
+        "caseSize": "43 mm",
+        "movement": "Automatic",
+        "waterResistance": "200 m",
+        "strap": "Rubber strap"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 20,
+      "name": "Mantel Clock",
+      "brand": "Alberto Select",
+      "lineup": "clocks",
+      "price": 160,
+      "currency": "USD",
+      "image": "/images/collection1_watch_03.jpg",
+      "gallery": [
+        "/images/collection1_watch_03.jpg"
+      ],
+      "description": "A graceful wooden clock for the living room shelf.",
+      "specs": {
+        "size": "28 cm tall",
+        "movement": "Quartz",
+        "material": "Wood",
+        "power": "1 AA battery"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": 21,
+      "name": "Wall Clock",
+      "brand": "Alberto Select",
+      "lineup": "clocks",
+      "price": 65,
+      "currency": "USD",
+      "image": "/images/collection1_watch_04.jpg",
+      "gallery": [
+        "/images/collection1_watch_04.jpg"
+      ],
+      "description": "Simple, readable and easy to hang, with a quiet sweep movement.",
+      "specs": {
+        "size": "35 cm wide",
+        "movement": "Quartz",
+        "material": "Wood frame",
+        "power": "1 AA battery"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": 22,
+      "name": "Desk Clock",
+      "brand": "Alberto Select",
+      "lineup": "clocks",
+      "price": 48,
+      "currency": "USD",
+      "image": "/images/collection1_watch_05.jpg",
+      "gallery": [
+        "/images/collection1_watch_05.jpg"
+      ],
+      "description": "A small clock that keeps your desk on time.",
+      "specs": {
+        "size": "14 cm wide",
+        "movement": "Quartz",
+        "material": "Wood and glass",
+        "power": "1 AA battery"
+      },
+      "condition": "New",
+      "inStock": true,
+      "featured": false
+    }
+  ]
+}
