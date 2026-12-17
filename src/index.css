@@ -5,10 +5,12 @@
   --gold-light: #e6c677;
   --text: #e8e8ea;
   --muted: #9a9ca5;
+  --sec-gap: clamp(4rem, 9vw, 7rem); /* space between Home page sections */
 }
 
 body {
   margin: 0;
+  overflow-x: clip;
   min-height: 100vh;
   background: var(--black);
   color: var(--text);
@@ -42,8 +44,46 @@ body {
 }
 .navbar .nav-link:hover { color: var(--gold-light); }
 .navbar .nav-link.active {
-  color: var(--black);
+  color: var(--text);
+  background: transparent;
+  position: relative;
+}
+/* gold underline under the page you are on */
+.navbar .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.2rem;
+  height: 2px;
   background: var(--gold);
+  border-radius: 2px;
+  pointer-events: none;
+}
+@media (max-width: 991.98px) {
+  .navbar .nav-link { width: fit-content; }
+}
+/* on a big screen with a mouse, the underline slides in on hover */
+@media (min-width: 992px) and (hover: hover) {
+  .navbar .nav-link { position: relative; }
+  .navbar .nav-link:not(.active)::after {
+    content: "";
+    position: absolute;
+    left: 0.9rem;
+    right: 0.9rem;
+    bottom: 0.2rem;
+    height: 2px;
+    background: var(--gold);
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.35s ease;
+    pointer-events: none;
+  }
+  .navbar .nav-link:not(.active):hover::after,
+  .navbar .nav-link:not(.active):focus-visible::after {
+    transform: scaleX(1);
+  }
 }
 
 /* ---------- page fade-in ---------- */
@@ -51,7 +91,7 @@ body {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: none; }
 }
-.page-fade { animation: fadeIn 0.5s ease both; }
+.page-fade { animation: fadeIn 0.5s ease; }
 
 @media (prefers-reduced-motion: reduce) {
   .page-fade { animation: none; }
@@ -92,3 +132,6 @@ body {
   border-color: var(--gold-light);
   color: var(--black);
 }
+
+/* stops full-width sections from causing a sideways scroll bar */
+.app-shell { overflow-x: clip; }

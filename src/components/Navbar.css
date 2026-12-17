@@ -72,6 +72,10 @@
 .mega-caret:hover {
   color: var(--gold-light);
 }
+/* big screens open the menus on hover, so the little arrow is not needed */
+@media (min-width: 992px) {
+  .mega-caret { display: none !important; }
+}
 
 .mega-panel {
   display: none;
@@ -188,4 +192,33 @@
   .mega-panel.show {
     animation: none;
   }
+}
+
+/* ---------- tile grids for the Technology, Gallery and Store Locator menus ---------- */
+@media (min-width: 992px) {
+  .mega-tiles.mega-tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .mega-tiles.mega-tiles-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.85rem; }
+  .mega-tiles.mega-tiles-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 0.85rem; }
+  .mega-tiles-9 img { max-height: 96px; }
+}
+
+/* city tiles in the Store Locator menu: an icon box instead of a photo */
+.mega-tiles .city-ico {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 72px;
+  margin-bottom: 0.4rem;
+  font-size: 1.6rem;
+  color: var(--gold);
+  border: 1px solid rgba(201, 164, 76, 0.3);
+  border-radius: 10px;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.mega-tiles a:hover .city-ico {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+}
+@media (max-width: 991.98px) {
+  .mega-tiles .city-ico { display: none; }
 }

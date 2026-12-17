@@ -7,20 +7,27 @@
       "address": "12 Timepiece Avenue, Ikeja, Lagos",
       "phone": "+234 800 000 0001",
       "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
-      "services": ["Retail", "Repair", "Appraisal"],
+      "services": [
+        "Retail",
+        "Repair",
+        "Appraisal"
+      ],
       "lat": 6.6018,
       "lon": 3.3515
     },
-     {
+    {
       "id": "Ikoyi",
       "name": "Alberto Watch Company, Ikoyi",
-      "city": "Ikoyi",
+      "city": "Lagos",
       "address": "8 johnson Close, Idowu crescent 2, Ikoyi",
       "phone": "+234 800 000 1903",
       "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
-      "services": ["Retail", "Repair"],
-      "lat": 8.0765,
-      "lon": 7.4898
+      "services": [
+        "Retail",
+        "Repair"
+      ],
+      "lat": 6.4549,
+      "lon": 3.4246
     },
     {
       "id": "victoria-island",
@@ -29,7 +36,10 @@
       "address": "5 Heritage Road, Victoria Island, Lagos",
       "phone": "+234 800 000 8202",
       "hours": "Mon to Sat, 10:00 AM to 7:00 PM",
-      "services": ["Retail", "Appraisal"],
+      "services": [
+        "Retail",
+        "Appraisal"
+      ],
       "lat": 6.4281,
       "lon": 3.4219
     },
@@ -40,7 +50,10 @@
       "address": "8 Meridian Close, Wuse 2, Abuja",
       "phone": "+234 800 000 7103",
       "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
-      "services": ["Retail", "Repair"],
+      "services": [
+        "Retail",
+        "Repair"
+      ],
       "lat": 9.0765,
       "lon": 7.4898
     },
@@ -51,9 +64,217 @@
       "address": "20 Chronos Street, GRA, Port Harcourt",
       "phone": "+234 800 000 0204",
       "hours": "Mon to Fri, 9:00 AM to 5:30 PM",
-      "services": ["Retail"],
+      "services": [
+        "Retail"
+      ],
       "lat": 4.8156,
       "lon": 7.0498
+    },
+    {
+      "id": "lekki",
+      "name": "Alberto Watch Company, Lekki",
+      "city": "Lagos",
+      "address": "14 Admiralty Way, Lekki Phase 1, Lagos",
+      "phone": "+234 800 000 0305",
+      "hours": "Mon to Sat, 10:00 AM to 7:00 PM",
+      "services": [
+        "Retail",
+        "Appraisal"
+      ],
+      "lat": 6.4478,
+      "lon": 3.4723
+    },
+    {
+      "id": "surulere",
+      "name": "Alberto Watch Company, Surulere",
+      "city": "Lagos",
+      "address": "22 Adeniran Ogunsanya Street, Surulere, Lagos",
+      "phone": "+234 800 000 0406",
+      "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+      "services": [
+        "Retail",
+        "Repair"
+      ],
+      "lat": 6.501,
+      "lon": 3.3569
+    },
+    {
+      "id": "maitama",
+      "name": "Alberto Watch Company, Maitama",
+      "city": "Abuja",
+      "address": "3 Aguiyi Ironsi Street, Maitama, Abuja",
+      "phone": "+234 800 000 0507",
+      "hours": "Mon to Sat, 10:00 AM to 6:00 PM",
+      "services": [
+        "Retail",
+        "Appraisal"
+      ],
+      "lat": 9.082,
+      "lon": 7.495
+    },
+    {
+      "id": "ibadan-bodija",
+      "name": "Alberto Watch Company, Ibadan Bodija",
+      "city": "Ibadan",
+      "address": "7 Bodija Market Road, Bodija, Ibadan",
+      "phone": "+234 800 000 0608",
+      "hours": "Mon to Sat, 9:00 AM to 5:30 PM",
+      "services": [
+        "Retail",
+        "Repair"
+      ],
+      "lat": 7.43,
+      "lon": 3.91
+    },
+    {
+      "id": "ibadan-dugbe",
+      "name": "Alberto Watch Company, Ibadan Dugbe",
+      "city": "Ibadan",
+      "address": "19 Lagos Road, Dugbe, Ibadan",
+      "phone": "+234 800 000 0709",
+      "hours": "Mon to Sat, 9:00 AM to 5:30 PM",
+      "services": [
+        "Retail"
+      ],
+      "lat": 7.385,
+      "lon": 3.894
+    },
+    {
+      "id": "garki",
+      "name": "Alberto Watch Company, Abuja Garki",
+      "city": "Abuja",
+      "address": "11 Ahmadu Bello Way, Garki, Abuja",
+      "phone": "+234 800 000 0810",
+      "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+      "services": [
+        "Retail",
+        "Repair"
+      ],
+      "lat": 9.043,
+      "lon": 7.489
+    },
+    {
+      "id": "jabi",
+      "name": "Alberto Watch Company, Abuja Jabi",
+      "city": "Abuja",
+      "address": "5 Jabi Lake Road, Jabi, Abuja",
+      "phone": "+234 800 000 0911",
+      "hours": "Mon to Sat, 10:00 AM to 7:00 PM",
+      "services": [
+        "Retail",
+        "Appraisal"
+      ],
+      "lat": 9.07,
+      "lon": 7.427
+    },
+    {
+      "id": "gwarinpa",
+      "name": "Alberto Watch Company, Abuja Gwarinpa",
+      "city": "Abuja",
+      "address": "28 Gwarinpa Estate Road, Gwarinpa, Abuja",
+      "phone": "+234 800 000 1012",
+      "hours": "Mon to Sat, 9:00 AM to 5:30 PM",
+      "services": [
+        "Retail"
+      ],
+      "lat": 9.11,
+      "lon": 7.4
+    },
+    {
+      "id": "trans-amadi",
+      "name": "Alberto Watch Company, Port Harcourt Trans Amadi",
+      "city": "Port Harcourt",
+      "address": "9 Trans Amadi Industrial Layout, Port Harcourt",
+      "phone": "+234 800 000 1113",
+      "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+      "services": [
+        "Retail",
+        "Repair"
+      ],
+      "lat": 4.804,
+      "lon": 7.03
+    },
+    {
+      "id": "rumuola",
+      "name": "Alberto Watch Company, Port Harcourt Rumuola",
+      "city": "Port Harcourt",
+      "address": "16 Rumuola Road, Port Harcourt",
+      "phone": "+234 800 000 1214",
+      "hours": "Mon to Sat, 10:00 AM to 7:00 PM",
+      "services": [
+        "Retail",
+        "Appraisal"
+      ],
+      "lat": 4.83,
+      "lon": 7.015
+    },
+    {
+      "id": "peter-odili",
+      "name": "Alberto Watch Company, Port Harcourt Peter Odili Road",
+      "city": "Port Harcourt",
+      "address": "31 Peter Odili Road, Port Harcourt",
+      "phone": "+234 800 000 1315",
+      "hours": "Mon to Sat, 9:00 AM to 5:30 PM",
+      "services": [
+        "Retail"
+      ],
+      "lat": 4.82,
+      "lon": 6.99
+    },
+    {
+      "id": "rumuokoro",
+      "name": "Alberto Watch Company, Port Harcourt Rumuokoro",
+      "city": "Port Harcourt",
+      "address": "4 Ikwerre Road, Rumuokoro, Port Harcourt",
+      "phone": "+234 800 000 1416",
+      "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+      "services": [
+        "Retail",
+        "Repair"
+      ],
+      "lat": 4.87,
+      "lon": 7.02
+    },
+    {
+      "id": "ibadan-challenge",
+      "name": "Alberto Watch Company, Ibadan Challenge",
+      "city": "Ibadan",
+      "address": "12 Challenge Road, Ibadan",
+      "phone": "+234 800 000 1517",
+      "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+      "services": [
+        "Retail",
+        "Repair"
+      ],
+      "lat": 7.36,
+      "lon": 3.87
+    },
+    {
+      "id": "ibadan-ring-road",
+      "name": "Alberto Watch Company, Ibadan Ring Road",
+      "city": "Ibadan",
+      "address": "25 Ring Road, Ibadan",
+      "phone": "+234 800 000 1618",
+      "hours": "Mon to Sat, 10:00 AM to 7:00 PM",
+      "services": [
+        "Retail",
+        "Appraisal"
+      ],
+      "lat": 7.34,
+      "lon": 3.9
+    },
+    {
+      "id": "ibadan-iyaganku",
+      "name": "Alberto Watch Company, Ibadan Iyaganku",
+      "city": "Ibadan",
+      "address": "8 Iyaganku GRA Road, Ibadan",
+      "phone": "+234 800 000 1719",
+      "hours": "Mon to Sat, 9:00 AM to 5:30 PM",
+      "services": [
+        "Retail"
+      ],
+      "lat": 7.39,
+      "lon": 3.88
     }
   ]
 }

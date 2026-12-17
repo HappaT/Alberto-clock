@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import PageTitle from '../components/PageTitle'
 import WatchPlaceholder from '../components/WatchPlaceholder'
 import Lightbox from '../components/Lightbox'
@@ -7,8 +8,14 @@ import './Gallery.css'
 function Gallery() {
   const [data, setData] = useState(null)
   const [error, setError] = useState('')
-  const [filter, setFilter] = useState('all')
+  const location = useLocation()
+  // the Gallery menu links here with ?brand=Rolex and so on
+  const brandInUrl = new URLSearchParams(location.search).get('brand') || 'all'
+  const [pick, setPick] = useState({ key: location.key, brand: brandInUrl })
   const [activeIndex, setActiveIndex] = useState(null)
+
+  // a button click wins until the address changes (a new location key), then the address wins
+  const filter = pick.key === location.key ? pick.brand : brandInUrl
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}gallery.json`)
@@ -24,12 +31,10 @@ function Gallery() {
   if (!data) return <p className="text-secondary">Loading...</p>
 
   const visible =
-    filter === 'all'
-      ? data.items
-      : data.items.filter((item) => item.category === filter)
+    filter === 'all' ? data.items : data.items.filter((item) => item.category === filter)
 
   const chooseFilter = (id) => {
-    setFilter(id)
+    setPick({ key: location.key, brand: id })
     setActiveIndex(null)
   }
 
@@ -79,7 +84,11 @@ function Gallery() {
         ))}
       </div>
 
-      {activeIndex !== null && (
+      {visible.length === 0 && (
+        <p className="gallery-empty">Photos for this brand are coming soon.</p>
+      )}
+
+      {activeIndex !== null && activeIndex < visible.length && (
         <Lightbox
           items={visible}
           index={activeIndex}

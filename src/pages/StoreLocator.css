@@ -109,3 +109,39 @@
 .store-detail a:not(.btn):hover {
   color: var(--gold-light);
 }
+
+/* previous / next buttons under the store list */
+.store-pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.pager-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--gold);
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  transition: color 0.25s, border-color 0.25s;
+}
+.pager-btn:hover:not(:disabled) {
+  color: var(--gold-light);
+  border-color: var(--gold-light);
+}
+.pager-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+.pager-count {
+  min-width: 3.5rem;
+  color: var(--text);
+  text-align: center;
+  font-weight: 600;
+}
