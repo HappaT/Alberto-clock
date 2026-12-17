@@ -76,15 +76,194 @@
         "Often has an anti-reflective coating for easier reading.",
         "Found on most luxury watches."
       ]
+    },
+    {
+      "id": "automatic",
+      "title": "Automatic Winding",
+      "icon": "bi-arrow-repeat",
+      "summary": "A weighted rotor winds the mainspring as you move your wrist.",
+      "points": [
+        "A half-moon shaped rotor spins with the motion of your arm and keeps the mainspring wound.",
+        "If the watch is left unworn for a day or two it can stop, and needs winding or a gentle shake to restart.",
+        "A watch winder box can keep an automatic watch running while it is not on your wrist."
+      ]
+    },
+    {
+      "id": "power-reserve",
+      "title": "Power Reserve",
+      "icon": "bi-battery-half",
+      "summary": "How long a mechanical watch keeps running once it is fully wound.",
+      "points": [
+        "Many mechanical watches run for about 40 hours, and some last for several days.",
+        "Some dials have a small indicator that shows how much power is left.",
+        "Wearing an automatic watch every day keeps it topped up without winding it by hand."
+      ]
+    },
+    {
+      "id": "jewels",
+      "title": "Jeweled Bearings",
+      "icon": "bi-record-circle",
+      "summary": "Tiny synthetic rubies reduce friction inside a mechanical movement.",
+      "points": [
+        "The jewels sit at the pivot points where the gears turn, so the metal parts wear much more slowly.",
+        "Many mechanical movements have between 17 and 30 jewels.",
+        "They are made in a laboratory, not mined, and are very hard and smooth."
+      ]
+    },
+    {
+      "id": "tourbillon",
+      "title": "Tourbillon",
+      "icon": "bi-hurricane",
+      "summary": "A rotating cage that helps a mechanical watch keep time while gravity pulls on its parts.",
+      "points": [
+        "Abraham-Louis Breguet patented the idea around 1801 for pocket watches.",
+        "The cage holds the balance wheel and escapement and usually turns once every minute.",
+        "On a wristwatch it is mostly a sign of fine craftsmanship, and each one is assembled by hand."
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health Sensors",
+      "icon": "bi-heart-pulse",
+      "summary": "Light sensors on the back of the watch read your pulse and more.",
+      "points": [
+        "An optical sensor shines light into your skin to measure your heart rate.",
+        "Many smart watches also track sleep, steps and blood oxygen.",
+        "The readings are a guide for fitness and wellbeing, not a medical diagnosis."
+      ]
+    },
+    {
+      "id": "gps",
+      "title": "GPS and Navigation",
+      "icon": "bi-geo-alt",
+      "summary": "Built-in satellite positioning tracks your route without needing a phone.",
+      "points": [
+        "GPS lets a sports watch record your distance, pace and the path you took.",
+        "Some watches show maps and turn-by-turn directions on the wrist.",
+        "Using GPS all the time uses the battery faster, so plan to charge more often."
+      ]
+    },
+    {
+      "id": "payments",
+      "title": "Contactless Payments",
+      "icon": "bi-credit-card-2-front",
+      "summary": "Pay for things by holding your watch near a card reader.",
+      "points": [
+        "A small NFC chip talks to the payment terminal over a very short distance.",
+        "Your real card number is replaced by a secure digital token, which keeps your details safer.",
+        "It only works with supported banks and has to be set up from your phone first."
+      ]
+    },
+    {
+      "id": "steel",
+      "title": "Stainless Steel",
+      "icon": "bi-shield-check",
+      "summary": "Tough, affordable and the most common metal for watch cases.",
+      "points": [
+        "Grades such as 316L resist rust and corrosion very well.",
+        "It can be polished to a mirror shine or brushed for a softer look.",
+        "Steel is heavier than titanium, and light scratches can be polished out by a watchmaker."
+      ]
+    },
+    {
+      "id": "titanium",
+      "title": "Titanium",
+      "icon": "bi-feather",
+      "summary": "Light and strong, and gentle on sensitive skin.",
+      "points": [
+        "It is roughly 40 percent lighter than steel, so large watches feel comfortable all day.",
+        "Titanium rarely causes skin reactions, which makes it a good choice for sensitive wrists.",
+        "Plain titanium scratches more easily than steel, so many watches add a hard coating."
+      ]
+    },
+    {
+      "id": "ceramic",
+      "title": "Ceramic",
+      "icon": "bi-circle-square",
+      "summary": "A very hard material used for bezels and whole cases.",
+      "points": [
+        "It is highly scratch resistant, and the colour and shine stay the same for years.",
+        "It feels light and smooth against the skin.",
+        "Because it is hard but brittle, a sharp knock can chip or crack it."
+      ]
+    },
+    {
+      "id": "straps",
+      "title": "Straps and Bracelets",
+      "icon": "bi-link-45deg",
+      "summary": "Leather, rubber and metal each suit a different way of living.",
+      "points": [
+        "Leather is classic and dressy, but it does not like water and is replaced every few years.",
+        "Rubber and silicone are waterproof and comfortable, which makes them ideal for sport.",
+        "Metal bracelets last the longest, and a watchmaker can add or remove links to fit your wrist."
+      ]
+    },
+    {
+      "id": "antimagnetic",
+      "title": "Anti-Magnetic Protection",
+      "icon": "bi-magnet",
+      "summary": "Shielding that stops everyday magnets from upsetting the watch.",
+      "points": [
+        "Phones, speakers and bag clasps can magnetise the hairspring of a mechanical watch and make it run fast.",
+        "Anti-magnetic watches use a soft iron shield or parts made from silicon.",
+        "If a watch starts gaining time, a watchmaker can demagnetise it in a few minutes."
+      ]
+    },
+    {
+      "id": "shock",
+      "title": "Shock Resistance",
+      "icon": "bi-arrows-collapse",
+      "summary": "Built-in cushioning protects the delicate parts from knocks.",
+      "points": [
+        "A shock absorber supports the fragile balance wheel so everyday bumps do not damage it.",
+        "Many watches are tested to survive a one metre drop onto a hard wooden floor.",
+        "Heavy impacts, such as golf or tennis swings, can still harm a mechanical movement."
+      ]
+    },
+    {
+      "id": "care",
+      "title": "Servicing and Care",
+      "icon": "bi-tools",
+      "summary": "Regular attention keeps a good watch running for decades.",
+      "points": [
+        "Mechanical watches are usually serviced every three to five years.",
+        "If you swim, have the seals and water resistance tested once a year.",
+        "Wipe it with a soft dry cloth and keep it away from extreme heat and strong magnets."
+      ]
     }
   ],
   "comparison": {
-    "columns": ["Type", "Power source", "Accuracy", "Maintenance"],
+    "columns": [
+      "Type",
+      "Power source",
+      "Accuracy",
+      "Maintenance"
+    ],
     "rows": [
-      ["Mechanical", "Wound mainspring", "A few seconds per day", "Service every few years"],
-      ["Quartz", "Battery", "A few seconds per month", "Battery change every few years"],
-      ["Solar", "Light", "A few seconds per month", "Very low"],
-      ["Smart", "Rechargeable battery", "Synced with your phone", "Charge every few days"]
+      [
+        "Mechanical",
+        "Wound mainspring",
+        "A few seconds per day",
+        "Service every few years"
+      ],
+      [
+        "Quartz",
+        "Battery",
+        "A few seconds per month",
+        "Battery change every few years"
+      ],
+      [
+        "Solar",
+        "Light",
+        "A few seconds per month",
+        "Very low"
+      ],
+      [
+        "Smart",
+        "Rechargeable battery",
+        "Synced with your phone",
+        "Charge every few days"
+      ]
     ]
   }
 }

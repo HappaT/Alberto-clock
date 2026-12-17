@@ -32,6 +32,7 @@
   background: #0b0c10;
   aspect-ratio: 1 / 1;
   cursor: pointer;
+  overflow: hidden;
 }
 .watch-media img {
   width: 100%;
@@ -113,7 +114,8 @@
 .watch-modal {
   position: relative;
   width: min(900px, 100%);
-  max-height: 92vh;
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
   overflow-y: auto;
   background: var(--panel);
   border: 1px solid var(--gold);
@@ -192,4 +194,77 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .watch-modal-backdrop, .watch-modal { animation: none; }
+}
+
+/* ---------- brand logo that pops up when you hover a watch card ---------- */
+.watch-media .brand-pop {
+  position: absolute;
+  left: 0.8rem;
+  bottom: 0.8rem;
+  width: 30%;
+  height: auto;
+  max-height: 22%;
+  object-fit: contain;
+  object-position: left bottom;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  transform: scale(0.3) translateY(16px);
+  transform-origin: left bottom;
+  filter: drop-shadow(0 1px 3px #000d) drop-shadow(0 0 9px #000a);
+  transition: opacity 0.16s ease-in, transform 0.18s ease-in;
+}
+.watch-card:hover .brand-pop,
+.watch-card:focus-within .brand-pop {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+  transition: opacity 0.22s ease-out, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+/* dark logos get a white outline so they stay readable on dark photos */
+.brand-pop[data-b="Rolex"],
+.brand-pop[data-b="Omega"] {
+  filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 2px 8px #000b) !important;
+}
+.brand-pop[data-b="Rolex"] { max-height: 28%; }
+.brand-pop[data-b="Omega"] { max-height: 30%; }
+/* width of each logo (they all have different shapes) */
+.brand-pop[data-b="Tissot"] { width: 26%; }
+.brand-pop[data-b="Omega"] { width: 22%; }
+.brand-pop[data-b="Breitling"] { width: 36%; }
+.brand-pop[data-b="Seiko"] { width: 28%; }
+.brand-pop[data-b="DanielWellington"] { width: 44%; }
+.brand-pop[data-b="Fossil"] { width: 26%; }
+.brand-pop[data-b="GShock"] { width: 30%; }
+.brand-pop[data-b="EmporioArmani"] { width: 42%; }
+.brand-pop[data-b="Rado"] { width: 28%; }
+.brand-pop[data-b="IWC"] { width: 20%; }
+.brand-pop[data-b="Hamilton"] { width: 32%; }
+.brand-pop[data-b="Alberto"] { width: 30%; }
+.brand-pop[data-b="Rolex"] { width: 30%; }
+.brand-pop[data-b="Bulova"] { width: 24%; }
+.brand-pop[data-b="Cartier"] { width: 30%; }
+.brand-pop[data-b="MichaelKors"] { width: 34%; }
+.brand-pop[data-b="PatekPhilippe"] { width: 42%; }
+.brand-pop[data-b="Hublot"] { width: 27%; }
+.brand-pop[data-b="RichardMille"] { width: 36%; }
+.brand-pop[data-b="JacobCo"] { width: 34%; }
+/* sold-out cards fade their photo, but the logo still shows on hover */
+.watch-card.sold-out .watch-media img.brand-pop { opacity: 0; }
+.watch-card.sold-out:hover .watch-media img.brand-pop,
+.watch-card.sold-out:focus-within .watch-media img.brand-pop { opacity: 1; }
+/* touch screens have no hover, so a tap shows the logo */
+@media (hover: none) {
+  .watch-card.sold-out:active .watch-media img.brand-pop { opacity: 1; }
+  .watch-card:active .brand-pop {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    transition: opacity 0.22s ease-out, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .watch-media .brand-pop,
+  .watch-media:hover .brand-pop {
+    transition: opacity 0.15s linear;
+    transform: none;
+  }
 }

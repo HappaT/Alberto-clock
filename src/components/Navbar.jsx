@@ -2,35 +2,94 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import VisitorCounter from './VisitorCounter'
 import { company } from '../data/company'
+import { galleryTiles, lineupTiles, storeTiles, technologyTiles } from '../data/menus'
 import './Navbar.css'
 
-const picture = (name) => `${import.meta.env.BASE_URL}images/watches/${name}.svg`
-
-// the tiles inside the Products menu
-const lineups = [
-  { id: 'luxury', name: 'Luxury', image: picture('midnight-dress-watch') },
-  { id: 'vintage', name: 'Vintage', image: picture('heritage-1960') },
-  { id: 'smart', name: 'Smart Watches', image: picture('active-tracker') },
-  { id: 'everyday', name: 'Everyday', image: picture('eco-drive-sport') },
-  { id: 'clocks', name: 'Clocks', image: picture('mantel-clock') },
-]
-
-// the other menu items (Products has its own dropdown below)
+// the plain menu items (Products, Technology, Gallery and Store Locator have their own dropdowns)
 const links = [
-  { to: '/technology', label: 'Technology' },
-  { to: '/gallery', label: 'Gallery' },
-  { to: '/store-locator', label: 'Store Locator' },
   { to: '/support', label: 'Support' },
   { to: '/about', label: 'About Us' },
 ]
 
 // hover only opens the menu on a big screen with a mouse
-const canHover = () =>
-  window.matchMedia?.('(min-width: 992px) and (hover: hover)').matches
+const canHover = () => window.matchMedia?.('(min-width: 992px) and (hover: hover)').matches
+
+// One top-level menu item with a dropdown of tiles.
+// On a big screen it opens on hover; on a phone or tablet it opens on tap.
+function MegaMenu({
+  id,
+  to,
+  label,
+  active,
+  title,
+  tiles,
+  tilesClass = '',
+  links: footerLinks = [],
+  openMenu,
+  setOpenMenu,
+  onNavigate,
+}) {
+  const isOpen = openMenu === id
+
+  return (
+    <li
+      className="nav-item has-mega"
+      onMouseEnter={() => canHover() && setOpenMenu(id)}
+      onMouseLeave={() => canHover() && setOpenMenu(null)}
+    >
+      <div className="mega-head">
+        <NavLink to={to} className={`nav-link ${active ? 'active' : ''}`} onClick={onNavigate}>
+          {label}
+        </NavLink>
+        <button
+          type="button"
+          className="mega-caret"
+          aria-label={`Show the ${label.toLowerCase()} menu`}
+          aria-expanded={isOpen}
+          aria-controls={`mega-${id}`}
+          onClick={() => setOpenMenu(canHover() || !isOpen ? id : null)}
+        >
+          <i className={`bi bi-chevron-${isOpen ? 'up' : 'down'}`}></i>
+        </button>
+      </div>
+
+      <div id={`mega-${id}`} className={`mega-panel ${isOpen ? 'show' : ''}`}>
+        <div className="container-fluid px-3 px-lg-4">
+          <p className="mega-title">{title}</p>
+          <ul className={`mega-tiles ${tilesClass}`}>
+            {tiles.map((tile) => (
+              <li key={tile.id}>
+                <Link to={tile.to} onClick={onNavigate}>
+                  {tile.icon ? (
+                    <span className="city-ico">
+                      <i className={`bi bi-${tile.icon}`}></i>
+                    </span>
+                  ) : (
+                    <img src={tile.image} alt="" loading="lazy" />
+                  )}
+                  <span>{tile.name}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          {footerLinks.length > 0 && (
+            <div className="mega-links">
+              {footerLinks.map((link) => (
+                <Link key={link.to} to={link.to} onClick={onNavigate}>
+                  {link.label} <i className="bi bi-arrow-right"></i>
+                </Link>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </li>
+  )
+}
 
 function Navbar() {
   const [open, setOpen] = useState(false) // the phone menu
-  const [productsOpen, setProductsOpen] = useState(false) // the Products dropdown
+  const [openMenu, setOpenMenu] = useState(null) // which dropdown is open (or null)
   const navRef = useRef(null)
   const { pathname } = useLocation()
 
@@ -39,16 +98,16 @@ function Navbar() {
 
   const closeAll = () => {
     setOpen(false)
-    setProductsOpen(false)
+    setOpenMenu(null)
   }
 
-  // Esc, or a click outside the menu, closes the Products dropdown
+  // Esc, or a click outside the menu, closes the open dropdown
   useEffect(() => {
     const onKey = (e) => {
-      if (e.key === 'Escape') setProductsOpen(false)
+      if (e.key === 'Escape') setOpenMenu(null)
     }
     const onClickOutside = (e) => {
-      if (navRef.current && !navRef.current.contains(e.target)) setProductsOpen(false)
+      if (navRef.current && !navRef.current.contains(e.target)) setOpenMenu(null)
     }
     document.addEventListener('keydown', onKey)
     document.addEventListener('mousedown', onClickOutside)
@@ -57,6 +116,8 @@ function Navbar() {
       document.removeEventListener('mousedown', onClickOutside)
     }
   }, [])
+
+  const menuProps = { openMenu, setOpenMenu, onNavigate: closeAll }
 
   return (
     <header className="alberto-header">
@@ -82,11 +143,7 @@ function Navbar() {
       <nav className="navbar navbar-expand-lg navbar-dark" ref={navRef}>
         <div className="container-fluid px-3 px-lg-4">
           <NavLink to="/" className="navbar-brand alberto-logo" onClick={closeAll}>
-            <img
-              className="brand-logo"
-              src={`${import.meta.env.BASE_URL}logo.svg`}
-              alt=""
-            />
+            <img className="brand-logo" src={`${import.meta.env.BASE_URL}logo.svg`} alt="" />
             <span>
               Alberto <strong>Watch Company</strong>
             </span>
@@ -104,56 +161,50 @@ function Navbar() {
 
           <div className={`collapse navbar-collapse ${open ? 'show' : ''}`}>
             <ul className="navbar-nav ms-auto">
-              {/* Products: a link plus a dropdown */}
-              <li
-                className="nav-item has-mega"
-                onMouseEnter={() => canHover() && setProductsOpen(true)}
-                onMouseLeave={() => canHover() && setProductsOpen(false)}
-              >
-                <div className="mega-head">
-                  <NavLink
-                    to="/products"
-                    className={`nav-link ${productsActive ? 'active' : ''}`}
-                    onClick={closeAll}
-                  >
-                    Products
-                  </NavLink>
-                  <button
-                    type="button"
-                    className="mega-caret"
-                    aria-label="Show the products menu"
-                    aria-expanded={productsOpen}
-                    aria-controls="mega-products"
-                    onClick={() => setProductsOpen(canHover() ? true : !productsOpen)}
-                  >
-                    <i className={`bi bi-chevron-${productsOpen ? 'up' : 'down'}`}></i>
-                  </button>
-                </div>
-
-                <div id="mega-products" className={`mega-panel ${productsOpen ? 'show' : ''}`}>
-                  <div className="container-fluid px-3 px-lg-4">
-                    <p className="mega-title">Shop by line-up</p>
-                    <ul className="mega-tiles">
-                      {lineups.map((l) => (
-                        <li key={l.id}>
-                          <Link to={`/products?lineup=${l.id}`} onClick={closeAll}>
-                            <img src={l.image} alt="" loading="lazy" />
-                            <span>{l.name}</span>
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                    <div className="mega-links">
-                      <Link to="/products" onClick={closeAll}>
-                        All products <i className="bi bi-arrow-right"></i>
-                      </Link>
-                      <Link to="/price-list" onClick={closeAll}>
-                        Price List <i className="bi bi-arrow-right"></i>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </li>
+              <MegaMenu
+                id="products"
+                to="/products"
+                label="Products"
+                active={productsActive}
+                title="Shop by line-up"
+                tiles={lineupTiles}
+                links={[
+                  { to: '/products', label: 'All products' },
+                  { to: '/price-list', label: 'Price List' },
+                ]}
+                {...menuProps}
+              />
+              <MegaMenu
+                id="technology"
+                to="/technology"
+                label="Technology"
+                active={pathname === '/technology'}
+                title="Explore by topic"
+                tiles={technologyTiles}
+                tilesClass="mega-tiles-4"
+                links={[{ to: '/technology', label: 'All technology' }]}
+                {...menuProps}
+              />
+              <MegaMenu
+                id="gallery"
+                to="/gallery"
+                label="Gallery"
+                active={pathname === '/gallery'}
+                title="Browse by brand"
+                tiles={galleryTiles}
+                tilesClass="mega-tiles-9"
+                links={[{ to: '/gallery', label: 'All photos' }]}
+                {...menuProps}
+              />
+              <MegaMenu
+                id="stores"
+                to="/store-locator"
+                label="Store Locator"
+                title="Find a store"
+                tiles={storeTiles}
+                tilesClass="mega-tiles-5"
+                {...menuProps}
+              />
 
               {links.map((link) => (
                 <li className="nav-item" key={link.to}>

@@ -1,9 +1,25 @@
 {
   "repairSteps": [
-    { "icon": "bi-box-arrow-in-down", "title": "Bring it in", "text": "Visit any of our stores with your watch. No appointment is needed." },
-    { "icon": "bi-clipboard-check", "title": "Inspection and quote", "text": "We check the watch, explain what it needs and give you an estimate before any work begins." },
-    { "icon": "bi-tools", "title": "Careful repair", "text": "Our watchmakers carry out the work and test the watch when they finish." },
-    { "icon": "bi-bag-check", "title": "Collect it", "text": "We tell you when it is ready, and you collect it with a receipt for the work." }
+    {
+      "icon": "bi-box-arrow-in-down",
+      "title": "Bring it in",
+      "text": "Visit any of our stores with your watch. No appointment is needed."
+    },
+    {
+      "icon": "bi-clipboard-check",
+      "title": "Inspection and quote",
+      "text": "We check the watch, explain what it needs and give you an estimate before any work begins."
+    },
+    {
+      "icon": "bi-tools",
+      "title": "Careful repair",
+      "text": "Our watchmakers carry out the work and test the watch when they finish."
+    },
+    {
+      "icon": "bi-bag-check",
+      "title": "Collect it",
+      "text": "We tell you when it is ready, and you collect it with a receipt for the work."
+    }
   ],
   "appraisal": {
     "appraise": [
@@ -18,7 +34,12 @@
       "A valid form of ID"
     ]
   },
-  "categories": ["Buying", "Repair", "Appraisal", "Care"],
+  "categories": [
+    "Buying",
+    "Repair",
+    "Appraisal",
+    "Care"
+  ],
   "faqs": [
     {
       "id": 1,

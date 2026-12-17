@@ -222,3 +222,11 @@
     animation: none;
   }
 }
+
+/* shown when a brand has no photos yet */
+.gallery-empty {
+  text-align: center;
+  color: var(--gold-light);
+  padding: 3.5rem 1rem;
+  font-size: 1.05rem;
+}
